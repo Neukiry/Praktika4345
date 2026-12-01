@@ -6,12 +6,52 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>653</width>
-    <height>454</height>
+    <width>714</width>
+    <height>550</height>
    </rect>
   </property>
+  <property name="minimumSize">
+   <size>
+    <width>550</width>
+    <height>550</height>
+   </size>
+  </property>
+  <property name="font">
+   <font>
+    <pointsize>10</pointsize>
+   </font>
+  </property>
   <property name="windowTitle">
-   <string>Dialog</string>
+   <string>Monitoring</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+	background-color: rgb(32, 36, 43);
+	color: rgb(255, 255, 255);
+}
+QLabel {
+	color: rgb(255, 255, 255);
+}
+QPushButton {
+	background-color: rgb(52, 152, 219);
+	color: rgb(255, 255, 255);
+	border-color: rgb(0, 0, 0);
+}
+QRadioButton {
+	color: rgb(255, 255, 255);
+}
+QSpinBox {
+	background-color: rgb(44, 50, 60);
+	color: rgb(255, 255, 255);
+	border-color: rgb(0, 0, 0);
+}
+QListWidget {
+	background-color: rgb(44, 50, 60);
+	color: rgb(255, 255, 255);
+	border-color: rgb(0, 0, 0);
+}
+
+</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
