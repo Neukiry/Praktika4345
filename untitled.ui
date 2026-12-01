@@ -102,16 +102,16 @@ QListWidget {
    <item>
     <layout class="QHBoxLayout" name="horizontalLayout_2">
      <item>
-      <widget class="QPushButton" name="btn_off">
+      <widget class="QPushButton" name="btn_on">
        <property name="text">
-        <string>Выключить</string>
+        <string>Включить</string>
        </property>
       </widget>
      </item>
      <item>
-      <widget class="QPushButton" name="btn_on">
+      <widget class="QPushButton" name="btn_off">
        <property name="text">
-        <string>Включить</string>
+        <string>Выключить</string>
        </property>
       </widget>
      </item>
