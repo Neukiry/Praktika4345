@@ -6,7 +6,7 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>714</width>
+    <width>625</width>
     <height>550</height>
    </rect>
   </property>
@@ -59,24 +59,42 @@ QListWidget {
      <item>
       <widget class="QLabel" name="label_temp">
        <property name="text">
-        <string>Температура</string>
+        <string>Температура: </string>
        </property>
       </widget>
      </item>
      <item>
       <widget class="QLabel" name="label_runtime">
        <property name="text">
-        <string>Время работы</string>
+        <string>Время работы: </string>
        </property>
       </widget>
      </item>
     </layout>
    </item>
    <item>
-    <widget class="QSpinBox" name="spin_upper"/>
-   </item>
-   <item>
-    <widget class="QSpinBox" name="spin_lower"/>
+    <layout class="QFormLayout" name="formLayout">
+     <item row="0" column="0">
+      <widget class="QLabel" name="label">
+       <property name="text">
+        <string>Верхний температурный порог</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QSpinBox" name="spin_upper"/>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="label_2">
+       <property name="text">
+        <string>Нижний температурный порог</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QSpinBox" name="spin_lower"/>
+     </item>
+    </layout>
    </item>
    <item>
     <layout class="QHBoxLayout" name="horizontalLayout_3">
